@@ -25,11 +25,6 @@ Cryptography site built with my UEPA Software Engineering team and presented at 
 🛠 HTML, CSS, JavaScript, CryptoJS, JSEncrypt<br>
 🔗 <a href="https://github.com/jotavedreis/criptografia-HASHMAX">Repository</a> · <a href="https://jotavedreis.github.io/criptografia-HASHMAX/">Live Demo</a>
 </p>
-<p align="left">
-<strong>🦷 Ateliê do Sorriso — Patient Call System</strong><br>
-Patient call system built for a real dental clinic, in use at reception, on the dentists' panels and on the waiting-room TV. Organizes the queue by priority and arrival order, with calls, history, sound and voice in Portuguese.<br>
-🛠 HTML, CSS, JavaScript, Firebase Realtime Database
-</p>
 <h3 align="left">🛠 Language and tools</h3>
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />
@@ -51,7 +46,7 @@ Patient call system built for a real dental clinic, in use at reception, on the 
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="aws logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="40" alt="aws logo" />
 </div>
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />
